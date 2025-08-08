@@ -1,0 +1,30 @@
+[
+  {
+    "wa_id": "1234567890",
+    "message_body": "Hello! This is a test message from the WhatsApp Business API.",
+    "from": "1234567890",
+    "user_name": "John Doe",
+    "user_number": "1234567890",
+    "timestamp": "2024-01-15T10:30:00.000Z",
+    "status": "delivered"
+  },
+  {
+    "wa_id": "0987654321",
+    "message_body": "Hi there! How can I help you today?",
+    "from": "0987654321",
+    "user_name": "Jane Smith",
+    "user_number": "0987654321",
+    "timestamp": "2024-01-15T11:15:00.000Z",
+    "status": "delivered"
+  },
+  {
+    "wa_id": "1234567890",
+    "message_body": "Thank you for your quick response!",
+    "from": "1234567890",
+    "user_name": "John Doe",
+    "user_number": "1234567890",
+    "timestamp": "2024-01-15T11:45:00.000Z",
+    "status": "read"
+  }
+]
+

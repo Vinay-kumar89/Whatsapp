@@ -1,0 +1,40 @@
+{
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "WHATSAPP_BUSINESS_ACCOUNT_ID",
+      "changes": [
+        {
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "PHONE_NUMBER",
+              "phone_number_id": "PHONE_NUMBER_ID"
+            },
+            "contacts": [
+              {
+                "profile": {
+                  "name": "Alice Johnson"
+                },
+                "wa_id": "1111111111"
+              }
+            ],
+            "messages": [
+              {
+                "from": "1111111111",
+                "id": "wamid.ABCDEFghijklmnop1234567890",
+                "timestamp": "1642425847",
+                "text": {
+                  "body": "Hello! I'm interested in your products."
+                },
+                "type": "text"
+              }
+            ]
+          },
+          "field": "messages"
+        }
+      ]
+    }
+  ]
+}
+

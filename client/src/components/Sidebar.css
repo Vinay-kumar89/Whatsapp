@@ -1,0 +1,158 @@
+.sidebar {
+  width: 30%;
+  min-width: 320px;
+  max-width: 500px;
+  background: white;
+  border-right: 1px solid #e0e0e0;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.sidebar-header {
+  height: 60px;
+  background: #f0f2f5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.sidebar-header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.profile-picture {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.profile-picture img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.sidebar-header-left h3 {
+  color: #3b4a54;
+  font-size: 16px;
+  font-weight: 400;
+  margin: 0;
+}
+
+.sidebar-header-right {
+  display: flex;
+  gap: 8px;
+}
+
+.header-btn {
+  width: 40px;
+  height: 40px;
+  border: none;
+  background: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #54656f;
+  font-size: 18px;
+  transition: background-color 0.2s;
+}
+
+.header-btn:hover {
+  background: rgba(11, 20, 26, 0.05);
+}
+
+.search-container {
+  background: #f0f2f5;
+  padding: 8px 12px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.search-input-container {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 8px;
+  padding: 8px 12px;
+  gap: 12px;
+}
+
+.search-back-btn {
+  border: none;
+  background: none;
+  color: #54656f;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-back-btn:hover {
+  background: rgba(11, 20, 26, 0.05);
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  color: #3b4a54;
+}
+
+.search-input::placeholder {
+  color: #8696a0;
+}
+
+.conversations-list {
+  flex: 1;
+  overflow-y: auto;
+  background: white;
+}
+
+.no-conversations {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 200px;
+  color: #8696a0;
+  font-size: 14px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    min-width: auto;
+    max-width: none;
+  }
+  
+  .sidebar-header-left h3 {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 640px) {
+  .sidebar {
+    border-right: none;
+  }
+  
+  .sidebar-header {
+    height: 56px;
+    padding: 0 12px;
+  }
+  
+  .search-container {
+    padding: 6px 8px;
+  }
+}
+
